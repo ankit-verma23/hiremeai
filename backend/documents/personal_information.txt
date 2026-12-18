@@ -1,0 +1,452 @@
+# Personal Information – Ankit Verma
+
+## 1. Personal Introduction
+
+My name is Ankit Verma. I am currently pursuing a Bachelor of Computer Applications (BCA) from Rajarshi School of Management & Technology, Varanasi, Uttar Pradesh. I belong to the 2024–2027 batch.
+
+I am interested in software development, backend engineering, full-stack development and artificial intelligence.
+
+Java is my primary programming language. I enjoy solving programming problems, building applications and exploring new technologies.
+
+My long-term career goal is to become a Full Stack AI Engineer. I want to develop complete software products that combine modern frontend technologies, powerful backend systems and intelligent AI capabilities.
+
+## 2. Education
+
+- **Degree:** Bachelor of Computer Applications (BCA)
+- **College:** Rajarshi School of Management & Technology
+- **Location:** Varanasi, Uttar Pradesh
+- **Batch:** 2024–2027
+- **Future Education Plan:** Master of Computer Applications (MCA)
+
+### Academic Performance
+
+| Semester | Percentage |
+|---|---:|
+| 1st Semester | 80% |
+| 2nd Semester | 74% |
+| 3rd Semester | 75% |
+| 4th Semester | 77% |
+
+My previously reported CGPA was approximately 7.6.
+
+### Academic Subjects
+
+I have studied the following subjects during my academic journey:
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Software Engineering
+- Computer Graphics and Multimedia
+- Optimization Techniques
+- Java Programming
+
+I have also worked on academic assignments involving Java, JDBC, AWT, Servlets, JSP and networking.
+
+## 3. Career Goals
+
+My goal is to become a Full Stack AI Engineer.
+
+I want to combine my software development knowledge with AI engineering to build intelligent, scalable and useful applications.
+
+My main professional interests include:
+
+- Full Stack Development
+- Backend Engineering
+- Java Development
+- Artificial Intelligence
+- Generative AI
+- Large Language Models (LLMs)
+- AI Agents
+- Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Software Architecture
+- System Design
+
+I am particularly interested in working at product-based technology companies.
+
+Some companies I aspire to work for include Adobe, Atlassian, Salesforce and other leading technology companies.
+
+## 4. Programming Knowledge
+
+### Java
+
+Java is my primary programming language and the language I prefer for DSA and backend development.
+
+I have studied and practiced:
+
+- Core Java
+- Object-Oriented Programming
+- Classes and Objects
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Abstraction
+- Interfaces
+- Abstract Classes
+- Exception Handling
+- Collections Framework
+- ArrayList
+- LinkedList
+- Vector
+- HashMap
+- Stack and Queue
+- Multithreading
+- File Handling
+- JDBC
+- Socket Programming
+- TCP and UDP
+- Java Networking
+
+I use Java to solve DSA problems and develop backend applications using Spring Boot.
+
+### Python
+
+I have started learning Python to expand my knowledge of AI Engineering and backend development.
+
+My experience includes:
+
+- Python Fundamentals
+- Functions and Modules
+- File Handling
+- JSON
+- PDF Processing
+- PyPDF
+- Python-docx
+- Pydantic
+- FastAPI
+- API Development
+- LLM API Integration
+- Structured AI Responses
+- Groq API
+
+I have also experimented with models such as `openai/gpt-oss-20b`.
+
+### Other Languages
+
+I have also worked with or explored:
+
+- C++
+- JavaScript
+- TypeScript
+
+Java remains my primary programming language, while Python is an important part of my AI Engineering learning journey.
+
+## 5. Frontend Development
+
+I have learned and worked with:
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Vite
+- Tailwind CSS
+- TypeScript
+
+I have experience creating responsive websites, reusable components, navigation bars, sidebars, forms and application interfaces.
+
+I have also worked on integrating React applications with backend REST APIs.
+
+I am particularly interested in creating clean, responsive and user-friendly interfaces that work properly across desktop, tablet and mobile devices.
+
+## 6. Backend Development
+
+Backend development is one of my major areas of interest.
+
+I have worked with:
+
+- Java
+- Spring Boot
+- Spring MVC
+- Spring Data JPA
+- Hibernate
+- JDBC
+- REST APIs
+- Python
+- FastAPI
+- Spring Security
+- JWT Authentication
+
+I understand and have practiced:
+
+- Controller-Service-Repository Architecture
+- DAO Architecture
+- Dependency Injection
+- CRUD Operations
+- REST API Development
+- Database Integration
+- JSON Request and Response Handling
+- Authentication and Authorization
+- JWT Authentication
+- Password Hashing
+- CORS Configuration
+
+I enjoy understanding backend architecture and how different components communicate with each other.
+
+## 7. Database Knowledge
+
+I have worked with relational databases, primarily MySQL.
+
+My database-related knowledge includes:
+
+- SQL
+- Database Design
+- Tables and Relationships
+- Primary and Foreign Keys
+- CRUD Operations
+- Database Connectivity
+- JDBC
+- JPA
+- Hibernate
+- MySQL Workbench
+- DBeaver
+
+I have used MySQL in several backend projects.
+
+## 8. AI Engineering Journey
+
+I am exploring Artificial Intelligence and AI Engineering because I want to become a Full Stack AI Engineer.
+
+I am particularly interested in building applications powered by Large Language Models.
+
+Some areas I have explored include:
+
+- Artificial Intelligence
+- Generative AI
+- Large Language Models
+- Prompt Engineering
+- Groq API
+- LLM Integration
+- Python
+- FastAPI
+- Pydantic
+- Structured AI Outputs
+- Resume Parsing
+- AI Chatbots
+
+### Additional Areas of Interest
+
+I am also interested in:
+
+- Retrieval-Augmented Generation (RAG)
+- Vector Databases
+- Embeddings
+- Semantic Search
+- AI Agents
+- Agentic AI
+- Tool Calling
+- LangChain
+- Spring AI
+- AI Application Deployment
+
+My objective is to understand how AI applications are developed, integrated and deployed.
+
+I want to combine AI with traditional full-stack development to create useful real-world products.
+
+## 9. Data Structures and Algorithms
+
+I primarily practice Data Structures and Algorithms using Java.
+
+I have studied:
+
+- Arrays
+- Strings
+- Linked Lists
+- Stack
+- Queue
+- Sorting Algorithms
+- Binary Search
+- Recursion
+- Backtracking
+- Dynamic Programming
+- Graphs
+- Hashing
+- Sliding Window
+- Two Pointers
+
+I have solved approximately 355 problems on LeetCode according to my latest update.
+
+I have also practiced the Striver A2Z DSA Sheet and participated in LeetCode challenges.
+
+My DSA practice includes problems involving arrays, strings, matrices, recursion, subsequences, dynamic programming, binary search and graphs.
+
+## 10. Projects
+
+### Expense Tracker – Full Stack Application
+
+I developed a full-stack Expense Tracker application using React, Tailwind CSS, Spring Boot and MySQL.
+
+**Technologies:**
+- Java
+- Spring Boot
+- React
+- Tailwind CSS
+- MySQL
+- Spring Data JPA
+- JWT
+
+**Features:**
+- User Registration and Login
+- Income Management
+- Expense Management
+- Category Management
+- Dashboard
+- User-specific Data Management
+- JWT Authentication
+
+I designed the backend using a layered architecture and connected the React frontend with Spring Boot REST APIs.
+
+This project helped me understand full-stack application development, authentication, database relationships and frontend-backend integration.
+
+### Banking Management System
+
+I worked on a console-based Banking Management System using Core Java, JDBC and MySQL.
+
+The project follows DAO-based architecture and uses Object-Oriented Programming principles.
+
+It focuses on database operations and menu-driven banking functionality.
+
+### Course Management Backend
+
+I developed a Course Management backend using Java and Spring Boot.
+
+This project includes REST APIs, CRUD operations, database integration and layered backend architecture.
+
+### Hospital Management System
+
+I also worked on designing a Hospital Management System to understand backend architecture and how different modules of a management application interact.
+
+### Personal Portfolio Website
+
+I developed my personal portfolio website using React, Vite and Tailwind CSS.
+
+I have worked on its responsive layout and deployment using platforms such as Vercel and Netlify.
+
+I am also integrating an AI-powered chatbot into my portfolio so visitors can interact with it and learn about my background, skills and projects.
+
+### Resume Parser / HireMeAI
+
+I have explored an AI-related resume processing project using Python.
+
+**Technologies:**
+- Python
+- FastAPI
+- PyPDF
+- Python-docx
+- Pydantic
+- LLM APIs
+
+I have practiced extracting text from PDF documents, processing resume information and generating structured AI responses.
+
+### CodeArena
+
+CodeArena is another project idea I have explored. I am interested in building developer-oriented applications that solve practical problems.
+
+## 11. Development Tools
+
+### Code Editors and IDEs
+
+- Visual Studio Code
+- IntelliJ IDEA
+
+### Database Tools
+
+- MySQL Workbench
+- DBeaver
+
+### Development Tools
+
+- Git
+- GitHub
+- Maven
+- Postman
+- PowerShell
+- Vite
+
+### Development Environment
+
+I have worked with Java JDK 25 and Spring Boot 4.x in my development environment.
+
+## 12. Technologies I Want to Explore Further
+
+### Backend and Distributed Systems
+
+- Advanced Spring Boot
+- Spring Security
+- Microservices
+- Redis
+- Apache Kafka
+- Docker
+- System Design
+- Backend Deployment
+
+### Frontend
+
+- Advanced React
+- TypeScript
+- Modern UI Development
+- Responsive Design
+
+### AI Engineering
+
+- Advanced Python
+- LLMs
+- RAG
+- Vector Databases
+- Embeddings
+- AI Agents
+- Agentic AI
+- Tool Calling
+- LangChain
+- Spring AI
+- AI Application Deployment
+
+## 13. Internship and Professional Journey
+
+I have actively explored internship opportunities to gain practical industry experience.
+
+I have used platforms such as:
+
+- Internshala
+- LinkedIn
+- Indeed
+
+I previously reported applying to more than 100 internship opportunities and receiving shortlisting opportunities for some of them.
+
+I have explored opportunities related to Java development, Spring Boot, backend development and full-stack development.
+
+## 14. Personality and Interests
+
+I consider myself curious, ambitious and interested in continuously improving my technical abilities.
+
+I enjoy exploring new technologies, understanding how different systems work and building applications.
+
+I am particularly interested in practical problem-solving and software development.
+
+I value accuracy, honesty and continuous learning.
+
+### Other Interests
+
+Apart from software development, I enjoy:
+
+- Watching anime
+- Exploring movies and entertainment
+- Following anime stories and characters
+- Learning about new technologies
+- Exploring AI applications
+- Building personal projects
+
+Some anime series I have discussed include My Hero Academia and My Hero Academia: Vigilantes.
+
+## 15. Long-Term Vision
+
+My long-term vision is to become a skilled Full Stack AI Engineer who can build complete, intelligent and scalable software applications.
+
+I want to develop strong foundations in software engineering, backend development, frontend development, databases, system design and artificial intelligence.
+
+I want to build meaningful projects, gain industry experience and eventually work with talented engineers on real-world products.
+
+My professional journey is still in progress, and I am continuously working towards becoming a better developer and engineer.
