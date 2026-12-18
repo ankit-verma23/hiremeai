@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from chatbot.chatbot import ask_chat_bot
+from backend.chatbot.chatbot import ask_chat_bot
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 
